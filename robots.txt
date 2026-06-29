@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://geetikavadali.github.io/sitemap.xml
